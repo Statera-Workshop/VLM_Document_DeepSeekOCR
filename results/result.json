@@ -1,0 +1,17 @@
+{
+ "name": "vlm_deepseek_ocr",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "word read accuracy (100 synthetic 6-letter word images)",
+ "value": 0.67,
+ "chance": 0.05,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.148,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 14:38",
+ "notes": "DeepSeek-OCR (Wei et al. 2025), eager attention; weights deepseek-ai/DeepSeek-OCR; examples ['\u0445\u0440\u0438\u0439\u0441\u0440', 'kzhehi', 'iokmmt']; pass threshold 0.05 (chance about 0); seed 777"
+}
